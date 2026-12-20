@@ -1,0 +1,14 @@
+{
+  "method": "Direct normalized word-shingle overlap against the user-supplied mid-report only",
+  "not_an_official_plagiarism_score": true,
+  "5_word_shingles": {
+    "shared_count": 106,
+    "current_report_count": 8325,
+    "current_report_overlap_percent": 1.273
+  },
+  "8_word_shingles": {
+    "shared_count": 26,
+    "current_report_count": 8581,
+    "current_report_overlap_percent": 0.303
+  }
+}

@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primitive color tokens */
+    --primitive-ink: oklch(0.155 0.025 255);
+    --primitive-panel: oklch(0.195 0.026 255);
+    --primitive-elevated: oklch(0.24 0.03 255);
+    --primitive-mint: oklch(0.81 0.105 245);
+    --primitive-paper: oklch(0.97 0.005 250);
+    --ink-oklch: 0.155 0.025 255;
+    --panel-oklch: 0.195 0.026 255;
+    --elevated-oklch: 0.24 0.03 255;
+    --mint-oklch: 0.81 0.105 245;
+    --paper-oklch: 0.97 0.005 250;
+
+    /* Semantic color tokens */
+    --color-ink: var(--primitive-ink);
+    --color-panel: var(--primitive-panel);
+    --color-elevated: var(--primitive-elevated);
+    --color-mint: var(--primitive-mint);
+    --color-paper: var(--primitive-paper);
+
+    --background: 225 28% 8%;
+    --foreground: 60 5% 96%;
+    --card: 225 24% 10%;
+    --card-foreground: 60 5% 96%;
+    --popover: 225 24% 10%;
+    --popover-foreground: 60 5% 96%;
+    --primary: 220 72% 75%;
+    --primary-foreground: 225 30% 9%;
+    --secondary: 225 18% 14%;
+    --secondary-foreground: 60 5% 96%;
+    --muted: 225 18% 14%;
+    --muted-foreground: 220 5% 66%;
+    --accent: 225 18% 15%;
+    --accent-foreground: 60 5% 96%;
+    --destructive: 350 72% 65%;
+    --destructive-foreground: 60 5% 96%;
+    --border: 225 14% 20%;
+    --input: 225 14% 20%;
+    --ring: 220 72% 75%;
+    --radius: 0.875rem;
+    --sidebar-background: 225 24% 10%;
+    --sidebar-foreground: 60 5% 96%;
+    --sidebar-primary: 220 72% 75%;
+    --sidebar-primary-foreground: 225 30% 9%;
+    --sidebar-accent: 225 18% 15%;
+    --sidebar-accent-foreground: 60 5% 96%;
+    --sidebar-border: 225 14% 20%;
+    --sidebar-ring: 220 72% 75%;
+  }
+
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    color-scheme: dark;
+    background: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-w-[320px] bg-ink font-sans text-base text-stone-100 antialiased;
+    min-height: 100dvh;
+  }
+
+  button, a, input, select, textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button, select { cursor: pointer; }
+  button:disabled, select:disabled { cursor: not-allowed; }
+
+  :focus-visible {
+    outline: 2px solid var(--color-mint);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    color: var(--color-ink);
+    background: var(--color-mint);
+  }
+
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--color-ink); }
+  ::-webkit-scrollbar-thumb { background: #30394d; border: 3px solid var(--color-ink); border-radius: 999px; }
+}
+
+@layer components {
+  .primary-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-mint px-5 py-3 text-sm font-bold text-ink transition-all duration-200 hover:bg-sky-200 hover:shadow-[0_8px_30px_rgba(125,167,255,0.18)] active:scale-[0.98] disabled:opacity-45 disabled:hover:shadow-none;
+  }
+
+  .secondary-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.025] px-4 py-2.5 text-sm font-semibold text-stone-400 transition-all duration-200 hover:border-white/20 hover:bg-white/[0.055] hover:text-stone-100 active:scale-[0.98] disabled:opacity-45;
+  }
+
+  .form-label {
+    @apply mb-2 block text-sm font-medium text-stone-400;
+  }
+
+  .form-input {
+    @apply block min-h-12 w-full rounded-xl border border-white/10 bg-ink/70 px-4 py-3 text-sm text-stone-200 outline-none transition-all duration-200 placeholder:text-stone-400 hover:border-white/20 focus:border-mint/50 focus:ring-2 focus:ring-mint/10;
+  }
+
+  .form-input[aria-invalid="true"] {
+    @apply border-rose-300/40 focus:border-rose-300/60 focus:ring-rose-300/10;
+  }
+
+  .field-error {
+    @apply mt-2 block text-xs leading-5 text-rose-200;
+  }
+
+  .page-title {
+    @apply font-display text-3xl font-medium leading-tight tracking-[-0.045em] text-stone-50 sm:text-4xl;
+  }
+
+  .page-subtitle {
+    @apply mt-2 max-w-2xl text-sm leading-6 text-stone-400 sm:text-base;
+  }
+
+  .section-title {
+    @apply font-display text-sm font-semibold tracking-[-0.02em] text-stone-200;
+  }
+
+  .metric-card {
+    @apply rounded-3xl border border-white/[0.07] bg-panel p-5 sm:p-6;
+  }
+
+  .empty-state {
+    @apply flex flex-col items-center px-5 py-16 text-center;
+  }
+
+  .empty-state h3 {
+    @apply mt-4 font-display text-base font-medium text-stone-300;
+  }
+
+  .empty-state p {
+    @apply mt-2 max-w-sm text-sm leading-6 text-stone-400;
+  }
+
+  .ambient-orb {
+    @apply pointer-events-none absolute size-[28rem] rounded-full blur-[110px];
+  }
+
+  .hero-grid {
+    background-image: linear-gradient(rgba(125, 167, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(125, 167, 255, 0.05) 1px, transparent 1px);
+    background-size: 36px 36px;
+    mask-image: linear-gradient(to right, transparent, black);
+  }
+
+  .page-enter {
+    animation: page-enter 180ms ease-out both;
+  }
+}
+
+select option {
+  color: #e7e5e4;
+  background: #171c19;
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: scale(0.985) translateY(4px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

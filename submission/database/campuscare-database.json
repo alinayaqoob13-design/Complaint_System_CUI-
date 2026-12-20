@@ -1,0 +1,238 @@
+{
+  "database": "campuscare",
+  "databaseType": "MySQL / MariaDB (XAMPP)",
+  "version": 2,
+  "exportedAt": "2026-12-16T13:50:44+00:00",
+  "users": [
+    {
+      "id": "USR-ADM-001",
+      "username": "admin",
+      "name": "Bilal Ahmed",
+      "registrationNo": "ADMIN-001",
+      "role": "admin",
+      "department": "Campus Administration"
+    },
+    {
+      "id": "USR-STU-001",
+      "username": "student",
+      "name": "Alina Yaqqoob",
+      "registrationNo": "FA23-BSE-013",
+      "role": "student",
+      "department": "Software Engineering"
+    },
+    {
+      "id": "USR-STU-002",
+      "username": "hamza",
+      "name": "Hamza Ali",
+      "registrationNo": "FA23-BSE-014",
+      "role": "student",
+      "department": "Software Engineering"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "CC-2026-001",
+      "studentId": "USR-STU-001",
+      "studentName": "Alina Yaqqoob",
+      "registrationNo": "FA23-BSE-013",
+      "title": "Projector display keeps flickering",
+      "category": "Classroom",
+      "location": "Room 204, Block B",
+      "description": "The projector display flickers every few minutes, making lecture slides difficult to read.",
+      "priority": "Medium",
+      "status": "In Progress",
+      "createdAt": "2026-12-14T11:50:20.000Z",
+      "updatedAt": "2026-12-15T11:50:20.000Z"
+    },
+    {
+      "id": "CC-2026-002",
+      "studentId": "USR-STU-001",
+      "studentName": "Alina Yaqqoob",
+      "registrationNo": "FA23-BSE-013",
+      "title": "Internet connection is unstable",
+      "category": "Internet",
+      "location": "Software Lab 2",
+      "description": "The lab Wi-Fi disconnects repeatedly during practical work and reconnects after several minutes.",
+      "priority": "High",
+      "status": "Submitted",
+      "createdAt": "2026-12-16T06:50:20.000Z",
+      "updatedAt": "2026-12-16T06:50:20.000Z"
+    },
+    {
+      "id": "CC-2026-003",
+      "studentId": "USR-STU-001",
+      "studentName": "Alina Yaqqoob",
+      "registrationNo": "FA23-BSE-013",
+      "title": "Broken chair near last row",
+      "category": "Furniture",
+      "location": "Room 108, Block A",
+      "description": "A chair in the last row has a damaged backrest and is unsafe for students to use.",
+      "priority": "Low",
+      "status": "Resolved",
+      "createdAt": "2026-12-11T13:50:20.000Z",
+      "updatedAt": "2026-12-13T13:50:20.000Z"
+    },
+    {
+      "id": "CC-2026-004",
+      "studentId": "USR-STU-002",
+      "studentName": "Hamza Ali",
+      "registrationNo": "FA23-BSE-014",
+      "title": "Ceiling fan making loud noise",
+      "category": "Electricity",
+      "location": "Room 301, Block C",
+      "description": "The ceiling fan is making a loud rattling sound and its speed fluctuates during operation.",
+      "priority": "Medium",
+      "status": "Submitted",
+      "createdAt": "2026-12-15T19:50:20.000Z",
+      "updatedAt": "2026-12-15T19:50:20.000Z"
+    },
+    {
+      "id": "CC-2026-005",
+      "studentId": "USR-STU-002",
+      "studentName": "Hamza Ali",
+      "registrationNo": "FA23-BSE-014",
+      "title": "Laboratory workstation not starting",
+      "category": "Laboratory",
+      "location": "Hardware Lab, Desk 12",
+      "description": "The workstation does not power on. The power cable and wall socket were checked by the lab attendant.",
+      "priority": "High",
+      "status": "In Progress",
+      "createdAt": "2026-12-15T05:50:20.000Z",
+      "updatedAt": "2026-12-16T01:50:20.000Z"
+    },
+    {
+      "id": "CC-2026-006",
+      "studentId": "USR-STU-002",
+      "studentName": "Hamza Ali",
+      "registrationNo": "FA23-BSE-014",
+      "title": "Lights repaired in study area",
+      "category": "Electricity",
+      "location": "Library Study Hall",
+      "description": "Two ceiling lights were not working in the rear study area, leaving the desks poorly illuminated.",
+      "priority": "Low",
+      "status": "Resolved",
+      "createdAt": "2026-12-12T13:50:20.000Z",
+      "updatedAt": "2026-12-14T17:50:20.000Z"
+    },
+    {
+      "id": "CC-2026-007",
+      "studentId": "USR-STU-001",
+      "studentName": "Alina Yaqqoob",
+      "registrationNo": "FA23-BSE-013",
+      "title": "Air conditioner not cooling in classroom",
+      "category": "Classroom",
+      "location": "Room 205, Block B",
+      "description": "The air conditioner runs continuously but does not cool the classroom, making afternoon lectures uncomfortable for students.",
+      "priority": "High",
+      "status": "Resolved",
+      "createdAt": "2026-12-16T13:50:29.000Z",
+      "updatedAt": "2026-12-16T13:50:38.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "1",
+      "complaintId": "CC-2026-001",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Alina Yaqqoob",
+      "createdAt": "2026-12-14T11:50:20.000Z"
+    },
+    {
+      "id": "2",
+      "complaintId": "CC-2026-001",
+      "status": "In Progress",
+      "note": "AV support has been assigned to inspect the projector.",
+      "actorName": "Bilal Ahmed",
+      "createdAt": "2026-12-15T11:50:20.000Z"
+    },
+    {
+      "id": "3",
+      "complaintId": "CC-2026-002",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Alina Yaqqoob",
+      "createdAt": "2026-12-16T06:50:20.000Z"
+    },
+    {
+      "id": "4",
+      "complaintId": "CC-2026-003",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Alina Yaqqoob",
+      "createdAt": "2026-12-11T13:50:20.000Z"
+    },
+    {
+      "id": "5",
+      "complaintId": "CC-2026-003",
+      "status": "Resolved",
+      "note": "The damaged chair was replaced and the area was checked.",
+      "actorName": "Bilal Ahmed",
+      "createdAt": "2026-12-13T13:50:20.000Z"
+    },
+    {
+      "id": "6",
+      "complaintId": "CC-2026-004",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Hamza Ali",
+      "createdAt": "2026-12-15T19:50:20.000Z"
+    },
+    {
+      "id": "7",
+      "complaintId": "CC-2026-005",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Hamza Ali",
+      "createdAt": "2026-12-15T05:50:20.000Z"
+    },
+    {
+      "id": "8",
+      "complaintId": "CC-2026-005",
+      "status": "In Progress",
+      "note": "Technician visit scheduled for the next lab session.",
+      "actorName": "Bilal Ahmed",
+      "createdAt": "2026-12-16T01:50:20.000Z"
+    },
+    {
+      "id": "9",
+      "complaintId": "CC-2026-006",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Hamza Ali",
+      "createdAt": "2026-12-12T13:50:20.000Z"
+    },
+    {
+      "id": "10",
+      "complaintId": "CC-2026-006",
+      "status": "Resolved",
+      "note": "Faulty light tubes were replaced by the maintenance team.",
+      "actorName": "Bilal Ahmed",
+      "createdAt": "2026-12-14T17:50:20.000Z"
+    },
+    {
+      "id": "11",
+      "complaintId": "CC-2026-007",
+      "status": "Submitted",
+      "note": "Complaint submitted for review.",
+      "actorName": "Alina Yaqqoob",
+      "createdAt": "2026-12-16T13:50:29.000Z"
+    },
+    {
+      "id": "12",
+      "complaintId": "CC-2026-007",
+      "status": "In Progress",
+      "note": "Maintenance team assigned to inspect the air conditioner.",
+      "actorName": "Bilal Ahmed",
+      "createdAt": "2026-12-16T13:50:33.000Z"
+    },
+    {
+      "id": "13",
+      "complaintId": "CC-2026-007",
+      "status": "Resolved",
+      "note": "Cooling system serviced and verified by the maintenance team.",
+      "actorName": "Bilal Ahmed",
+      "createdAt": "2026-12-16T13:50:38.000Z"
+    }
+  ]
+}

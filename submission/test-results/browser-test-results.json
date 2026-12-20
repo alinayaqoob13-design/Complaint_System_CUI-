@@ -1,0 +1,72 @@
+{
+  "application": "CampusCare",
+  "testedAt": "2026-12-16T13:50:50.022Z",
+  "browser": "Chromium",
+  "viewportTests": [
+    "1440x1000",
+    "375x812"
+  ],
+  "checks": [
+    {
+      "id": "B-01",
+      "description": "Cold start and XAMPP MySQL database initialization",
+      "status": "PASS"
+    },
+    {
+      "id": "B-02",
+      "description": "Negative login test rejects invalid credentials",
+      "status": "PASS"
+    },
+    {
+      "id": "B-03",
+      "description": "Student role login and dashboard rendering",
+      "status": "PASS"
+    },
+    {
+      "id": "B-04",
+      "description": "Negative form test blocks incomplete complaint submission",
+      "status": "PASS"
+    },
+    {
+      "id": "B-05",
+      "description": "Student submits a valid complaint and receives a tracking ID",
+      "status": "PASS"
+    },
+    {
+      "id": "B-06",
+      "description": "Complaint details, status timeline, session, and data persist after refresh",
+      "status": "PASS"
+    },
+    {
+      "id": "B-07",
+      "description": "Administrator changes complaint status to In Progress with a progress note",
+      "status": "PASS"
+    },
+    {
+      "id": "B-08",
+      "description": "Administrator resolves complaint and timeline is retained",
+      "status": "PASS"
+    },
+    {
+      "id": "B-09",
+      "description": "Live summary, CSV summary export, and password-free database export",
+      "status": "PASS"
+    },
+    {
+      "id": "B-10",
+      "description": "375px responsive layout, mobile drawer navigation, and no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "id": "B-11",
+      "description": "Zero unexpected console errors or HTTP failures; intentional invalid-login 401 excluded",
+      "status": "PASS"
+    }
+  ],
+  "consoleErrors": [],
+  "failedResponses": [],
+  "summary": {
+    "passed": 11,
+    "failed": 0
+  }
+}

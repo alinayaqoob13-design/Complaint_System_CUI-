@@ -1,0 +1,65 @@
+{
+  "application": "CampusCare",
+  "backend": "XAMPP PHP + MySQL / MariaDB",
+  "checks": [
+    {
+      "id": "A-01",
+      "description": "XAMPP MariaDB health and exactly three relational tables",
+      "status": "PASS"
+    },
+    {
+      "id": "A-02",
+      "description": "Unauthenticated complaint access is rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "A-03",
+      "description": "Invalid password receives an authentication rejection",
+      "status": "PASS"
+    },
+    {
+      "id": "A-04",
+      "description": "Student login returns the personalized account and a PHP session cookie",
+      "status": "PASS"
+    },
+    {
+      "id": "A-05",
+      "description": "Student complaint and history data is restricted to the signed-in student",
+      "status": "PASS"
+    },
+    {
+      "id": "A-06",
+      "description": "Student cannot perform an administrator status update",
+      "status": "PASS"
+    },
+    {
+      "id": "A-07",
+      "description": "Student cannot export the complete campus database",
+      "status": "PASS"
+    },
+    {
+      "id": "A-08",
+      "description": "Server-side validation rejects incomplete and invalid complaint fields",
+      "status": "PASS"
+    },
+    {
+      "id": "A-09",
+      "description": "Administrator can read all seven tested campus complaints",
+      "status": "PASS"
+    },
+    {
+      "id": "A-10",
+      "description": "Admin JSON export contains MySQL data without password fields",
+      "status": "PASS"
+    },
+    {
+      "id": "A-11",
+      "description": "Logout invalidates the PHP session and protects later requests",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "passed": 11,
+    "failed": 0
+  }
+}
