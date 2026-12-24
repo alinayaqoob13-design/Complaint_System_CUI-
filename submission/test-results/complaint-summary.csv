@@ -1,8 +1,0 @@
-"Complaint ID","Student","Registration No","Title","Category","Location","Priority","Status","Created At","Updated At"
-"CC-2026-007","Alina Yaqqoob","FA23-BSE-013","Air conditioner not cooling in classroom","Classroom","Room 205, Block B","High","Resolved","2026-12-16T13:50:29.000Z","2026-12-16T13:50:38.000Z"
-"CC-2026-002","Alina Yaqqoob","FA23-BSE-013","Internet connection is unstable","Internet","Software Lab 2","High","Submitted","2026-12-16T06:50:20.000Z","2026-12-16T06:50:20.000Z"
-"CC-2026-005","Hamza Ali","FA23-BSE-014","Laboratory workstation not starting","Laboratory","Hardware Lab, Desk 12","High","In Progress","2026-12-15T05:50:20.000Z","2026-12-16T01:50:20.000Z"
-"CC-2026-004","Hamza Ali","FA23-BSE-014","Ceiling fan making loud noise","Electricity","Room 301, Block C","Medium","Submitted","2026-12-15T19:50:20.000Z","2026-12-15T19:50:20.000Z"
-"CC-2026-001","Alina Yaqqoob","FA23-BSE-013","Projector display keeps flickering","Classroom","Room 204, Block B","Medium","In Progress","2026-12-14T11:50:20.000Z","2026-12-15T11:50:20.000Z"
-"CC-2026-006","Hamza Ali","FA23-BSE-014","Lights repaired in study area","Electricity","Library Study Hall","Low","Resolved","2026-12-12T13:50:20.000Z","2026-12-14T17:50:20.000Z"
-"CC-2026-003","Alina Yaqqoob","FA23-BSE-013","Broken chair near last row","Furniture","Room 108, Block A","Low","Resolved","2026-12-11T13:50:20.000Z","2026-12-13T13:50:20.000Z"
